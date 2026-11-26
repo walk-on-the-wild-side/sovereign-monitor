@@ -1,6 +1,6 @@
 fired_at,severity,rule,scope,metric,detail
-2026-11-25,critical,anomaly,em_oas,3.47,em_oas anomaly active (z=3.47)
-2026-11-25,critical,input_drift,fx_PAK,1.405,PSI 1.41 on fx_PAK (recent vs baseline window)
-2026-11-25,critical,staleness,bloomberg_rss,134.0,bloomberg_rss newest record is 134d old (threshold 2d)
-2026-11-25,warning,input_drift,fx_LAO,0.673,PSI 0.67 on fx_LAO (recent vs baseline window)
-2026-11-25,warning,input_drift,fx_UZB,0.864,PSI 0.86 on fx_UZB (recent vs baseline window)
+2026-11-26,critical,anomaly,em_oas,3.46,em_oas anomaly active (z=3.46)
+2026-11-26,critical,input_drift,fx_PAK,1.419,PSI 1.42 on fx_PAK (recent vs baseline window)
+2026-11-26,critical,input_drift,fx_UZB,1.422,PSI 1.42 on fx_UZB (recent vs baseline window)
+2026-11-26,critical,staleness,bloomberg_rss,135.0,bloomberg_rss newest record is 135d old (threshold 2d)
+2026-11-26,warning,input_drift,fx_LAO,0.658,PSI 0.66 on fx_LAO (recent vs baseline window)
