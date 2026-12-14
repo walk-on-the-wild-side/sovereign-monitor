@@ -1,5 +1,6 @@
 fired_at,severity,rule,scope,metric,detail
-2026-12-13,critical,input_drift,fx_LAO,1.794,PSI 1.79 on fx_LAO (recent vs baseline window)
-2026-12-13,critical,input_drift,fx_PAK,1.344,PSI 1.34 on fx_PAK (recent vs baseline window)
-2026-12-13,critical,input_drift,fx_UZB,2.064,PSI 2.06 on fx_UZB (recent vs baseline window)
-2026-12-13,critical,staleness,bloomberg_rss,152.0,bloomberg_rss newest record is 152d old (threshold 2d)
+2026-12-14,critical,anomaly,fx_MDV,23.19,fx_MDV anomaly active (z=23.19)
+2026-12-14,critical,input_drift,fx_LAO,1.764,PSI 1.76 on fx_LAO (recent vs baseline window)
+2026-12-14,critical,input_drift,fx_PAK,1.262,PSI 1.26 on fx_PAK (recent vs baseline window)
+2026-12-14,critical,input_drift,fx_UZB,2.067,PSI 2.07 on fx_UZB (recent vs baseline window)
+2026-12-14,critical,staleness,bloomberg_rss,153.0,bloomberg_rss newest record is 153d old (threshold 2d)
