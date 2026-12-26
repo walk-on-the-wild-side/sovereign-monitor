@@ -1,7 +1,7 @@
 fired_at,severity,rule,scope,metric,detail
-2026-12-25,critical,input_drift,fx_LAO,1.317,PSI 1.32 on fx_LAO (recent vs baseline window)
-2026-12-25,critical,input_drift,fx_PAK,1.344,PSI 1.34 on fx_PAK (recent vs baseline window)
-2026-12-25,critical,input_drift,fx_UZB,2.168,PSI 2.17 on fx_UZB (recent vs baseline window)
-2026-12-25,critical,staleness,bloomberg_rss,164.0,bloomberg_rss newest record is 164d old (threshold 2d)
-2026-12-25,warning,input_drift,fx_IND,0.824,PSI 0.82 on fx_IND (recent vs baseline window)
-2026-12-25,warning,staleness,imf,86.0,imf newest record is 86d old (threshold 75d)
+2026-12-26,critical,input_drift,fx_LAO,1.317,PSI 1.32 on fx_LAO (recent vs baseline window)
+2026-12-26,critical,input_drift,fx_PAK,1.344,PSI 1.34 on fx_PAK (recent vs baseline window)
+2026-12-26,critical,input_drift,fx_UZB,2.168,PSI 2.17 on fx_UZB (recent vs baseline window)
+2026-12-26,critical,staleness,bloomberg_rss,165.0,bloomberg_rss newest record is 165d old (threshold 2d)
+2026-12-26,warning,input_drift,fx_IND,0.824,PSI 0.82 on fx_IND (recent vs baseline window)
+2026-12-26,warning,staleness,imf,87.0,imf newest record is 87d old (threshold 75d)
